@@ -129,8 +129,8 @@ Scripts, automations, helper templates, voice commands, and dashboards for the [
 
 ## Medication Reminders (moved)
 Multi-dose medication reminders — actionable notifications that nag until marked given, missed-dose escalation (time-sensitive push + spoken TTS), and household-synced "given or not" state with logbook accountability — have moved to their own dedicated repositories:
-- **[ha-medication-reminder](https://github.com/magikh0e/ha-medication-reminder)** — YAML package version (stable, no dependencies).
-- **[ha-medication-reminder-hacs](https://github.com/magikh0e/ha-medication-reminder-hacs)** — HACS custom integration with UI config, supply tracking, and flexible scheduling (alpha).
+- **[ha-medication-reminder](https://github.com/magikh0e/ha-medication-reminder)** - HACS custom integration and the current version: UI config, per-dose scheduling, supply tracking, and companion reminder automations.
+- **[ha-medication-reminder-yaml](https://github.com/magikh0e/ha-medication-reminder-yaml)** - The original pure-YAML package (no dependencies), now deprecated in favor of the integration above.
 
 ## More Home Assistant Projects (separate repos)
 A few device integrations and dashboards outgrew this repo and now live on their own:
