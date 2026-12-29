@@ -37,6 +37,7 @@ Several of these have longer write-ups published at **[magikh0e.pl/pubHomeAutoma
 
 **Other**
 - [Medication Reminders (moved)](#medication-reminders-moved)
+- [More Home Assistant Projects (separate repos)](#more-home-assistant-projects-separate-repos)
 - [Misc Automations](#misc-automations)
 
 ---
@@ -87,6 +88,8 @@ None - uses only built-in Home Assistant cards (markdown, picture-entity, gauge,
 ## Volcano Hybrid — Scripts, Dashboards & Voice
 Scripts, automations, helper templates, voice commands, and dashboards for the [SavageNL/home-assistant-volcano-hybrid](https://github.com/SavageNL/home-assistant-volcano-hybrid) BLE integration. Session controls implement the [Vapesuvius temperature ladder](https://www.reddit.com/user/Vapesuvius/comments/zuwcs7/) (179 → 185 → 191 → 199 → 205 °C). Stock Lovelace cards only — no HACS dependencies.
 
+> I also keep my own fork of the integration at [magikh0e/home-assistant-volcano-hybrid](https://github.com/magikh0e/home-assistant-volcano-hybrid).
+
 > 📖 Full write-up with the reasoning behind each file: [magikh0e.pl/pubHomeAutomation/volcano-hybrid.html](https://magikh0e.pl/pubHomeAutomation/volcano-hybrid.html)
 
 ### <ins>Dashboards</ins>
@@ -128,6 +131,12 @@ Scripts, automations, helper templates, voice commands, and dashboards for the [
 Multi-dose medication reminders — actionable notifications that nag until marked given, missed-dose escalation (time-sensitive push + spoken TTS), and household-synced "given or not" state with logbook accountability — have moved to their own dedicated repositories:
 - **[ha-medication-reminder](https://github.com/magikh0e/ha-medication-reminder)** — YAML package version (stable, no dependencies).
 - **[ha-medication-reminder-hacs](https://github.com/magikh0e/ha-medication-reminder-hacs)** — HACS custom integration with UI config, supply tracking, and flexible scheduling (alpha).
+
+## More Home Assistant Projects (separate repos)
+A few device integrations and dashboards outgrew this repo and now live on their own:
+- **[ha-puffco-peak](https://github.com/magikh0e/ha-puffco-peak)** - Control a Puffco Peak Pro from Home Assistant over Bluetooth (LORAX protocol). HACS custom integration.
+- **[ha-home-grow](https://github.com/magikh0e/ha-home-grow)** - Track plants in Home Assistant: growth stage, health, and age, with feeding schedules and reminders on the way. Native HACS integration.
+- **[ha-creality-dashboards](https://github.com/magikh0e/ha-creality-dashboards)** - Stock-card dashboards for Creality printers on the `ha_creality_ws` integration; the K2 Plus dashboard above is one of them.
 
 ## Misc Automations
 [Contact Sensor Issue-State Notification (Blueprint)](https://github.com/magikh0e/haos_stuff/blob/main/contactSensorIssueState.yaml) - Reusable HA blueprint that fires push + persistent notifications when a binary_sensor (or group) stays in an "issue state" (open / triggered / unavailable) longer than a configurable duration. Handles debounce, an optional gating condition, auto-clear, repeat reminders, multi-target notify, and custom enter/leave actions. Instantiate once per door/window/motion sensor.  
